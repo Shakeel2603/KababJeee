@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HSM Foods</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <section class="navBar">
+    <div class="topNav">
+      <div class="logo"><a href="#"><span>HSM</span> Foods</a></div>
+      <div class="navItems">
+        <a href="#welcome">Home</a>
+        <a href="#about">About</a>
+        <a href="#recipies">Recipies</a>
+        <a href="#foods">Foods</a>
+        <a href="#cart">Cart</a>
+        <a href="#order">Order</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Welcome -->
+  <section class="welcome" id="welcome">
+    <div class="welcomeMain">
+      <div class="welcomeLeft">
+        <h1>Skip The Diet,<br>Just Eat Healthy<br>With <span>HSM</span> Foods</h1>
+        <p>Imagine you don't need a diet because we provide healthy and delicious food for you!</p>
+        <a href="#foods"><button>Order Food</button></a>
+      </div>
+      <div class="welcomeRight"><img src="health food.jpg" class="img-responsive" alt="Healthy Food"/></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="aboutMain">
+      <div class="aboutLeft"><img src="chef.jpg" class="img-responsive" alt="Chef"/></div>
+      <div class="aboutRight">
+        <h1>About Me</h1>
+        <p>We are HSM. We've rounded up our 60 best, easy dinner recipes! From grilled steak to braised chickpeas to all the sheet pan dinners—we've got you covered.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recipies -->
+  <section class="recipies" id="recipies">
+    <h2 class="text-center">My Recipies</h2>
+    <div class="recipieControl">
+      <div class="recBox">
+        <img src="snaks.jpg" class="img-responsive" />
+        <div class="imgDesc">
+          <h2>Snacks</h2>
+          <p>Delicious homemade snacks.</p>
+          <button class="get-recipe-btn" onclick="showRecipe()">Get Recipe</button>
+        </div>
+      </div>
+      <div class="recBox">
+        <img src="burger.jpg" class="img-responsive" />
+        <div class="imgDesc">
+          <h2>Burger</h2>
+          <p>Juicy and flavorful burger recipe.</p>
+          <button class="get-recipe-btn" onclick="showRecipe()">Get Recipe</button>
+        </div>
+      </div>
+      <div class="recBox">
+        <img src="dinner.jpg" class="img-responsive" />
+        <div class="imgDesc">
+          <h2>Dinner</h2>
+          <p>Quick & easy dinner for the family.</p>
+          <button class="get-recipe-btn" onclick="showRecipe()">Get Recipe</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Foods -->
+  <section class="foods" id="foods">
+    <h2 class="text-center">Popular Foods</h2>
+    <div class="foodArea">
+      <div class="foodBox">
+        <img src="pizza.jpg" class="img-responsive" />
+        <h2>Pizza</h2>
+        <p>$5</p>
+        <button onclick="addToCart('Pizza', 5)">Add to Cart</button>
+      </div>
+      <div class="foodBox">
+        <img src="bur.jpg" class="img-responsive" />
+        <h2>Burger</h2>
+        <p>$4</p>
+        <button onclick="addToCart('Burger', 4)">Add to Cart</button>
+      </div>
+      <div class="foodBox">
+        <img src="momo.jpg" class="img-responsive" />
+        <h2>Momo</h2>
+        <p>$6</p>
+        <button onclick="addToCart('Momo', 6)">Add to Cart</button>
+      </div>
+      <div class="foodBox">
+        <img src="Hotdog.jpg" class="img-responsive" />
+        <h2>Hotdog</h2>
+        <p>$3</p>
+        <button onclick="addToCart('Hotdog', 3)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart -->
+  <section class="cart-section" id="cart">
+    <h2 class="text-center">🛒 Your Cart</h2>
+    <div id="cartItems"></div>
+    <div class="subtotal">Subtotal: $<span id="subtotal">0</span></div>
+  </section>
+
+  <!-- Order Form -->
+  <section class="order" id="order">
+    <div class="container">
+      <h2 class="text-center">Place Your Order</h2>
+      <form onsubmit="return validateForm()">
+        <input type="text" id="foodName" class="field" placeholder="Food Name" required />
+        <input type="number" id="quantity" class="field" placeholder="Quantity" required />
+        <input type="email" id="email" class="field" placeholder="Email" required />
+        <input type="tel" id="phone" class="field" placeholder="Phone" required />
+        <textarea id="address" class="field" placeholder="Address" required></textarea>
+        <button type="submit">Order Now</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <section class="footer">
+    <h1><span>HSM</span> Foods</h1>
+    <p>Eat healthy to live healthy. Live healthy to live happy.</p>
+    <p>&copy; 2025 HSM Foods. All Rights Reserved. Cooked with ❤️ by HSM.</p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
